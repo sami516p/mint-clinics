@@ -102,7 +102,7 @@ function initBeforeAfterSliders() {
       let pos = ((x - rect.left) / rect.width) * 100;
       pos = Math.max(5, Math.min(95, pos));
       handle.style.left = pos + '%';
-      afterImg.style.clipPath = `inset(0 ${pos}% 0 0)`;
+      afterImg.style.clipPath = `polygon(0 0, ${pos}% 0, ${pos}% 100%, 0 100%)`;
       handle.setAttribute('aria-valuenow', Math.round(pos));
     }
 
